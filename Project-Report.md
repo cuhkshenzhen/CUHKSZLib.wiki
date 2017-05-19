@@ -1,0 +1,204 @@
+GitHub: https://github.com/cuhkshenzhen/CUHKSZLib
+
+Project Maintainers:
+
+余鹏飞 Pengfei YU (115010271)
+
+余湘港 Xianggang YU (115010273)
+
+叶晓星 Xiaoxing YE (115010270)
+
+黄轩 Xuan HUANG (115010159)
+
+## What we have done?
+
+Common:
+
+-  Adopted C++ 11 standard.
+-  Highly depends on CI (Continuous Integration) to test the library in multi-platforms (Linux, macOS and Windows) and under different compilers (G++, Clang and MSVC).
+-  Unit tests are written to test our library. Also, gtest (Google test framework) is used to simplified the process.
+-  Able to be pre-compiled and use later.
+-  Use CMake to auto-generate Makefile, more flexible.
+-  Code reviewed by teammates, reducing errors.
+
+…
+
+Algorithms
+
+-  `mapAll` function for containers: You are able to loop the whole container and apply a function to each of them. Result will be returned.
+-  Container filter: Similar to `mapAll`, while all elements where the function returns true will be returned.
+-  Zip: Cartesian product of containers. Works like 
+
+Utils
+
+-  Base64 Encode & Decode: 
+
+   >  **Base64** is a group of similar [binary-to-text encoding](https://en.wikipedia.org/wiki/Binary-to-text_encoding) schemes that represent [binary data](https://en.wikipedia.org/wiki/Binary_data) in an [ASCII](https://en.wikipedia.org/wiki/ASCII) string format by translating it into a [radix](https://en.wikipedia.org/wiki/Radix)-64 representation.  
+   >
+   >  — WikiPedia (https://en.wikipedia.org/wiki/Base64) 
+
+   In this library, you can encode or decode a string using Base64 scheme.
+
+-  urlEncode: You can encode a string to be used in a query part of a URL, as a convenient way to pass variables to the web page.
+
+-  urlDecode: A reverse function of urlEncode. Decode a string into its originated form.
+
+-  JSON (Simple form)
+
+   -  **JSON** (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. 
+   -  In this library, you can parse an JSON string into a C++ object. You may also build an JSON object from scratch.
+   -  The API is very simple and it supports range-based iteration (new feature in C++ 11)
+
+-  stringCast: You may cast a string to any type you want (need to have operator>> method).
+
+## Project Structure and Responsibility
+
+#### Xuan HUANG (115010159)
+
+-  math
+-  others
+-  DFS & BFS algorithm
+
+#### Xiaoxing YE (115010270)
+
+-  Utils
+
+#### Pengfei YU (115010271)
+
+-  Safer random library
+-  string
+-  math functions
+-  KMP Algorithm
+
+#### Xianggang YU (115010273)
+
+-  Simpler interface for standard library
+
+| File Name                                | Responser    |
+| ---------------------------------------- | ------------ |
+| ./Doxyfile                               | Pengfei YU   |
+| ./appveyor.yml                           | Pengfei YU   |
+| ./samples/random.cpp                     | Pengfei YU   |
+| ./samples/stringCast.cpp                 | Xiaoxing YE  |
+| ./samples/trie.cpp                       | Pengfei YU   |
+| ./src/algorithm/edit_distance.cpp        |              |
+| ./src/algorithm/kmp.cpp                  |              |
+| ./src/base64/base64_functions.cpp        |              |
+| ./src/include/algorithm/Filter.h         | Xiaoxing YE  |
+| ./src/include/algorithm/Map.h            | Xiaoxing YE  |
+| ./src/include/algorithm/Zip.h            | Xiaoxing YE  |
+| ./src/include/algorithm/algorithm_functions.h |              |
+| ./src/include/algorithm.h                |              |
+| ./src/include/base64/base64_functions.h  | Xiaoxing YE  |
+| ./src/include/base64.h                   | Xiaoxing YE  |
+| ./src/include/containers/List.h          | Xianggang YU |
+| ./src/include/containers/Map.h           | Xianggang YU |
+| ./src/include/containers/MultiMap.h      | Xianggang YU |
+| ./src/include/containers/MultiSet.h      | Xianggang YU |
+| ./src/include/containers/Queue.h         | Xianggang YU |
+| ./src/include/containers/Set.h           | Xianggang YU |
+| ./src/include/containers/Stack.h         | Xianggang YU |
+| ./src/include/containers/Vector.h        | Xianggang YU |
+| ./src/include/containers.h               | Xianggang YU |
+| ./src/include/geometry/Circle.h          |              |
+| ./src/include/geometry/Point.h           |              |
+| ./src/include/geometry/Polygon.h         |              |
+| ./src/include/geometry.h                 |              |
+| ./src/include/graph/Point.h              |              |
+| ./src/include/graph.h                    |              |
+| ./src/include/json/Json.h                | Xiaoxing YE  |
+| ./src/include/json/json_functions.h      | Xiaoxing YE  |
+| ./src/include/json.h                     | Xiaoxing YE  |
+| ./src/include/math_utils/Fraction.h      |              |
+| ./src/include/math_utils/Matrix.h        |              |
+| ./src/include/math_utils/math_functions.h |              |
+| ./src/include/math_utils.h               |              |
+| ./src/include/network/network_functions.h | Xiaoxing YE  |
+| ./src/include/network.h                  | Xiaoxing YE  |
+| ./src/include/random/BernoulliDistribution.h |              |
+| ./src/include/random/BinomialDistribution.h |              |
+| ./src/include/random/ChiSquaredDistribution.h |              |
+| ./src/include/random/Distribution.h      |              |
+| ./src/include/random/ExponentialDistribution.h |              |
+| ./src/include/random/GammaDistribution.h |              |
+| ./src/include/random/GeometricDistribution.h |              |
+| ./src/include/random/NegativeBinomialDistribution.h |              |
+| ./src/include/random/NormalDistribution.h |              |
+| ./src/include/random/PoissonDistribution.h |              |
+| ./src/include/random/Random.h            |              |
+| ./src/include/random/StudentTDistribution.h |              |
+| ./src/include/random/UniformDistribution.h |              |
+| ./src/include/random/UniformIntDistribution.h |              |
+| ./src/include/random/random_functions.h  |              |
+| ./src/include/random.h                   |              |
+| ./src/include/string_utils/StringCast.h  | Xiaoxing YE  |
+| ./src/include/string_utils/Trie.h        |              |
+| ./src/include/string_utils.h             |              |
+| ./src/include/utils/error.h              |              |
+| ./src/include/utils.h                    |              |
+| ./src/json/Json.cpp                      | Xiaoxing YE  |
+| ./src/json/json_functions.cpp            | Xiaoxing YE  |
+| ./src/math_utils/binary_pow.cpp          |              |
+| ./src/math_utils/statistics.cpp          |              |
+| ./src/network/network_functions.cpp      | Xiaoxing YE  |
+| ./src/random/BernoulliDistribution.cpp   |              |
+| ./src/random/BinomialDistribution.cpp    |              |
+| ./src/random/GammaDistribution.cpp       |              |
+| ./src/random/NegativeBinomialDistribution.cpp |              |
+| ./src/random/NormalDistribution.cpp      |              |
+| ./src/random/PoissonDistribution.cpp     |              |
+| ./src/random/Random.cpp                  |              |
+| ./src/random/StudentTDistribution.cpp    |              |
+| ./src/random/UniformDistribution.cpp     |              |
+| ./src/random/UniformIntDistribution.cpp  |              |
+| ./src/random/random_functions.cpp        |              |
+| ./src/string_utils/Trie.cpp              |              |
+| ./tests/CMakeLists.txt                   |              |
+| ./tests/algorithm/algorithm_test.cpp     |              |
+| ./tests/base64/base64_functions_test.cpp |              |
+| ./tests/containers/list_test.cpp         |              |
+| ./tests/containers/map_test.cpp          |              |
+| ./tests/containers/multimap_test.cpp     |              |
+| ./tests/containers/multiset_test.cpp     |              |
+| ./tests/containers/queue_test.cpp        |              |
+| ./tests/containers/set_test.cpp          |              |
+| ./tests/containers/stack_test.cpp        |              |
+| ./tests/containers/vector_test.cpp       |              |
+| ./tests/json/JsonTest.cpp                | Xiaoxing YE  |
+| ./tests/json/json_functions_test.cpp     | Xiaoxing YE  |
+| ./tests/math_utils/math_functions_test.cpp |              |
+| ./tests/network/network_functions_test.cpp | Xiaoxing YE  |
+| ./tests/random/BernoulliDistributionTest.cpp |              |
+| ./tests/random/BinomialDistributionTest.cpp |              |
+| ./tests/random/ChiSquaredDistributionTest.cpp |              |
+| ./tests/random/DistributionTest.cpp      |              |
+| ./tests/random/ExponentialDistributionTest.cpp |              |
+| ./tests/random/GammaDistributionTest.cpp |              |
+| ./tests/random/GeometricDistributionTest.cpp |              |
+| ./tests/random/NegativeBinomialDistributionTest.cpp |              |
+| ./tests/random/NormalDistributionTest.cpp |              |
+| ./tests/random/PoissonDistributionTest.cpp |              |
+| ./tests/random/RandomTest.cpp            |              |
+| ./tests/random/StudentTDistributionTest.cpp |              |
+| ./tests/random/UniformDistributionTest.cpp |              |
+| ./tests/random/UniformIntDistributionTest.cpp |              |
+| ./tests/random/random_functions_test.cpp |              |
+| ./tests/string_utils/TrieTest.cpp        |              |
+| ./tests/string_utils/string_functions_test.cpp | Xiaoxing YE  |
+| ./tests/test_main.cpp                    |              |
+
+ 
+
+## What we have learned?
+
+Xiaoxing Ye:
+
+-  How to write readable codes. We work in team and do code reviews by companions, so it is very necessary to write codes that others can read.
+-  How to adopt knowledges learned in course into actual practice. For example in JSON, template classes are widely used since it is a container. Many others like function pointers, iterators, overridden methods are also used.
+
+## What we have not done (compared with the proposal)?
+
+Utils
+
+-  Network (get and post method): It is hard to implement a network library from scratch, since we only use standard library and there is no such methods to use. If we adopt third-party libraries like cURL or boost, it violates our goal (to minimize the requirement).
+-  ​
