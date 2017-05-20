@@ -175,6 +175,12 @@ Pengfei Yu:
 * How to write unit tests and integration tests with google test framework.
 * How to implement the algorithms which are described in natural language and pseudocode.
 
+Xianggang Yu:
+
+- How to use Github to cooperate with group members.
+- How to use the standard library. Since my work is to simplify the interface of standard library, so I thoroughly learned the standard library. Not only I learned how to use it, but I also got a clearer understanding of standard library.
+- How to design template class interface in the client's position. Some interfaces of standard library containers are not user-friendly to clients, thus I need to refine them in my code.
+- How to write unit tests with google test framework.
 
 ## What we have not done (compared with the proposal)?
 
