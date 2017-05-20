@@ -103,6 +103,11 @@ Project Maintainers:
 | ./src/algorithm/edit_distance.cpp        | Pengfei YU             |
 | ./src/algorithm/kmp.cpp                  | Pengfei YU             |
 | ./src/base64/base64_functions.cpp        |                        |
+| ./src/graph/Edge.cpp                     | Xuan Huang             |
+| ./src/graph/Tree.cpp                     | Xuan Huang             |
+| ./src/graph/BST.cpp                      | Xuan Huang             |
+| ./src/graph/Vertex.cpp                   | Xuan Huang             |
+| ./src/geometry/Line.cpp                  | Xuan Huang             |
 | ./src/include/algorithm/Filter.h         | Xiaoxing YE            |
 | ./src/include/algorithm/Map.h            | Xiaoxing YE            |
 | ./src/include/algorithm/Zip.h            | Xiaoxing YE            |
@@ -112,17 +117,22 @@ Project Maintainers:
 | ./src/include/base64.h                   | Xiaoxing YE            |
 | ./src/include/containers/*               | Xianggang YU           |
 | ./src/include/containers.h               | Pengfei YU            |
-| ./src/include/geometry/Circle.h          |                        |
-| ./src/include/geometry/Point.h           |                        |
-| ./src/include/geometry/Polygon.h         |                        |
+| ./src/include/geometry/Circle.h          | Xuan Huang             |
+| ./src/include/geometry/Point.h           | Xuan Huang             |
+| ./src/include/geometry/Line.h            | Xuan Huang             |
 | ./src/include/geometry.h                 |                        |
-| ./src/include/graph/Point.h              |                        |
+| ./src/include/graph/Vertex.h             | Xuan Huang             |
+| ./src/include/graph/Edge.h               | Xuan Huang             |
+| ./src/include/graph/Tree.h               | Xuan Huang             |
+| ./src/include/graph/BST.h                | Xuan Huang             |
+| ./src/include/graph/SegmentTree.h        | Xuan Huang             |
+| ./src/include/graph/DFS.h                | Xuan Huang             |
 | ./src/include/graph.h                    |                        |
 | ./src/include/json/Json.h                | Xiaoxing YE            |
 | ./src/include/json/json_functions.h      | Xiaoxing YE            |
 | ./src/include/json.h                     | Xiaoxing YE            |
-| ./src/include/math_utils/Fraction.h      |                        |
-| ./src/include/math_utils/Matrix.h        |                        |
+| ./src/include/math_utils/Fraction.h      | Xuan Huang             |
+| ./src/include/math_utils/Matrix.h        | Xuan Huang             |
 | ./src/include/math_utils/math_functions.h | Pengfei YU             |
 | ./src/include/math_utils.h               | Pengfei YU             |
 | ./src/include/network/network_functions.h | Xiaoxing YE            |
