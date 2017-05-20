@@ -74,119 +74,72 @@ Utils
 
 -  Simpler interface for standard library
 
-| File Name                                | Responser    |
-| ---------------------------------------- | ------------ |
-| ./Doxyfile                               | Pengfei YU   |
-| ./appveyor.yml                           | Pengfei YU   |
-| ./samples/random.cpp                     | Pengfei YU   |
-| ./samples/stringCast.cpp                 | Xiaoxing YE  |
-| ./samples/trie.cpp                       | Pengfei YU   |
-| ./src/algorithm/edit_distance.cpp        |              |
-| ./src/algorithm/kmp.cpp                  |              |
-| ./src/base64/base64_functions.cpp        |              |
-| ./src/include/algorithm/Filter.h         | Xiaoxing YE  |
-| ./src/include/algorithm/Map.h            | Xiaoxing YE  |
-| ./src/include/algorithm/Zip.h            | Xiaoxing YE  |
-| ./src/include/algorithm/algorithm_functions.h |              |
-| ./src/include/algorithm.h                |              |
-| ./src/include/base64/base64_functions.h  | Xiaoxing YE  |
-| ./src/include/base64.h                   | Xiaoxing YE  |
-| ./src/include/containers/List.h          | Xianggang YU |
-| ./src/include/containers/Map.h           | Xianggang YU |
-| ./src/include/containers/MultiMap.h      | Xianggang YU |
-| ./src/include/containers/MultiSet.h      | Xianggang YU |
-| ./src/include/containers/Queue.h         | Xianggang YU |
-| ./src/include/containers/Set.h           | Xianggang YU |
-| ./src/include/containers/Stack.h         | Xianggang YU |
-| ./src/include/containers/Vector.h        | Xianggang YU |
-| ./src/include/containers.h               | Xianggang YU |
-| ./src/include/geometry/Circle.h          |              |
-| ./src/include/geometry/Point.h           |              |
-| ./src/include/geometry/Polygon.h         |              |
-| ./src/include/geometry.h                 |              |
-| ./src/include/graph/Point.h              |              |
-| ./src/include/graph.h                    |              |
-| ./src/include/json/Json.h                | Xiaoxing YE  |
-| ./src/include/json/json_functions.h      | Xiaoxing YE  |
-| ./src/include/json.h                     | Xiaoxing YE  |
-| ./src/include/math_utils/Fraction.h      |              |
-| ./src/include/math_utils/Matrix.h        |              |
-| ./src/include/math_utils/math_functions.h |              |
-| ./src/include/math_utils.h               |              |
-| ./src/include/network/network_functions.h | Xiaoxing YE  |
-| ./src/include/network.h                  | Xiaoxing YE  |
-| ./src/include/random/BernoulliDistribution.h |              |
-| ./src/include/random/BinomialDistribution.h |              |
-| ./src/include/random/ChiSquaredDistribution.h |              |
-| ./src/include/random/Distribution.h      |              |
-| ./src/include/random/ExponentialDistribution.h |              |
-| ./src/include/random/GammaDistribution.h |              |
-| ./src/include/random/GeometricDistribution.h |              |
-| ./src/include/random/NegativeBinomialDistribution.h |              |
-| ./src/include/random/NormalDistribution.h |              |
-| ./src/include/random/PoissonDistribution.h |              |
-| ./src/include/random/Random.h            |              |
-| ./src/include/random/StudentTDistribution.h |              |
-| ./src/include/random/UniformDistribution.h |              |
-| ./src/include/random/UniformIntDistribution.h |              |
-| ./src/include/random/random_functions.h  |              |
-| ./src/include/random.h                   |              |
-| ./src/include/string_utils/StringCast.h  | Xiaoxing YE  |
-| ./src/include/string_utils/Trie.h        |              |
-| ./src/include/string_utils.h             |              |
-| ./src/include/utils/error.h              |              |
-| ./src/include/utils.h                    |              |
-| ./src/json/Json.cpp                      | Xiaoxing YE  |
-| ./src/json/json_functions.cpp            | Xiaoxing YE  |
-| ./src/math_utils/binary_pow.cpp          |              |
-| ./src/math_utils/statistics.cpp          |              |
-| ./src/network/network_functions.cpp      | Xiaoxing YE  |
-| ./src/random/BernoulliDistribution.cpp   |              |
-| ./src/random/BinomialDistribution.cpp    |              |
-| ./src/random/GammaDistribution.cpp       |              |
-| ./src/random/NegativeBinomialDistribution.cpp |              |
-| ./src/random/NormalDistribution.cpp      |              |
-| ./src/random/PoissonDistribution.cpp     |              |
-| ./src/random/Random.cpp                  |              |
-| ./src/random/StudentTDistribution.cpp    |              |
-| ./src/random/UniformDistribution.cpp     |              |
-| ./src/random/UniformIntDistribution.cpp  |              |
-| ./src/random/random_functions.cpp        |              |
-| ./src/string_utils/Trie.cpp              |              |
-| ./tests/CMakeLists.txt                   |              |
-| ./tests/algorithm/algorithm_test.cpp     |              |
-| ./tests/base64/base64_functions_test.cpp |              |
-| ./tests/containers/list_test.cpp         |              |
-| ./tests/containers/map_test.cpp          |              |
-| ./tests/containers/multimap_test.cpp     |              |
-| ./tests/containers/multiset_test.cpp     |              |
-| ./tests/containers/queue_test.cpp        |              |
-| ./tests/containers/set_test.cpp          |              |
-| ./tests/containers/stack_test.cpp        |              |
-| ./tests/containers/vector_test.cpp       |              |
-| ./tests/json/JsonTest.cpp                | Xiaoxing YE  |
-| ./tests/json/json_functions_test.cpp     | Xiaoxing YE  |
-| ./tests/math_utils/math_functions_test.cpp |              |
-| ./tests/network/network_functions_test.cpp | Xiaoxing YE  |
-| ./tests/random/BernoulliDistributionTest.cpp |              |
-| ./tests/random/BinomialDistributionTest.cpp |              |
-| ./tests/random/ChiSquaredDistributionTest.cpp |              |
-| ./tests/random/DistributionTest.cpp      |              |
-| ./tests/random/ExponentialDistributionTest.cpp |              |
-| ./tests/random/GammaDistributionTest.cpp |              |
-| ./tests/random/GeometricDistributionTest.cpp |              |
-| ./tests/random/NegativeBinomialDistributionTest.cpp |              |
-| ./tests/random/NormalDistributionTest.cpp |              |
-| ./tests/random/PoissonDistributionTest.cpp |              |
-| ./tests/random/RandomTest.cpp            |              |
-| ./tests/random/StudentTDistributionTest.cpp |              |
-| ./tests/random/UniformDistributionTest.cpp |              |
-| ./tests/random/UniformIntDistributionTest.cpp |              |
-| ./tests/random/random_functions_test.cpp |              |
-| ./tests/string_utils/TrieTest.cpp        |              |
-| ./tests/string_utils/string_functions_test.cpp | Xiaoxing YE  |
-| ./tests/test_main.cpp                    |              |
-
+| File Name                                | Responser              |
+| ---------------------------------------- | ---------------------- |
+| ./Doxyfile                               | Pengfei YU             |
+| ./appveyor.yml                           | Pengfei YU             |
+| ./samples/random.cpp                     | Pengfei YU             |
+| ./samples/stringCast.cpp                 | Xiaoxing YE            |
+| ./samples/trie.cpp                       | Pengfei YU             |
+| ./src/algorithm/edit_distance.cpp        | Pengfei YU             |
+| ./src/algorithm/kmp.cpp                  | Pengfei YU             |
+| ./src/base64/base64_functions.cpp        |                        |
+| ./src/include/algorithm/Filter.h         | Xiaoxing YE            |
+| ./src/include/algorithm/Map.h            | Xiaoxing YE            |
+| ./src/include/algorithm/Zip.h            | Xiaoxing YE            |
+| ./src/include/algorithm/algorithm_functions.h |                        |
+| ./src/include/algorithm.h                |                        |
+| ./src/include/base64/base64_functions.h  | Xiaoxing YE            |
+| ./src/include/base64.h                   | Xiaoxing YE            |
+| ./src/include/containers/*               | Xianggang YU           |
+| ./src/include/containers.h               | Xianggang YU           |
+| ./src/include/geometry/Circle.h          |                        |
+| ./src/include/geometry/Point.h           |                        |
+| ./src/include/geometry/Polygon.h         |                        |
+| ./src/include/geometry.h                 |                        |
+| ./src/include/graph/Point.h              |                        |
+| ./src/include/graph.h                    |                        |
+| ./src/include/json/Json.h                | Xiaoxing YE            |
+| ./src/include/json/json_functions.h      | Xiaoxing YE            |
+| ./src/include/json.h                     | Xiaoxing YE            |
+| ./src/include/math_utils/Fraction.h      |                        |
+| ./src/include/math_utils/Matrix.h        |                        |
+| ./src/include/math_utils/math_functions.h | Pengfei YU             |
+| ./src/include/math_utils.h               | Pengfei YU             |
+| ./src/include/network/network_functions.h | Xiaoxing YE            |
+| ./src/include/network.h                  | Xiaoxing YE            |
+| ./src/include/random/*                   | Pengfei YU             |
+| ./src/include/random.h                   | Pengfei YU             |
+| ./src/include/string_utils/StringCast.h  | Xiaoxing YE            |
+| ./src/include/string_utils/Trie.h        | Pengfei YU             |
+| ./src/include/string_utils.h             | Pengfei YU             |
+| ./src/include/utils/error.h              | Xiaoxing YE/Pengfei YU |
+| ./src/include/utils.h                    | Pengfei YU             |
+| ./src/json/Json.cpp                      | Xiaoxing YE            |
+| ./src/json/json_functions.cpp            | Xiaoxing YE            |
+| ./src/math_utils/binary_pow.cpp          | Pengfei YU             |
+| ./src/math_utils/statistics.cpp          | Pengfei YU             |
+| ./src/network/network_functions.cpp      | Xiaoxing YE            |
+| ./src/random/*                           | Pengfei YU             |
+| ./src/string_utils/Trie.cpp              | Pengfei YU             |
+| ./tests/algorithm/algorithm_test.cpp     | Xiaoxing YE/Pengfei YU |
+| ./tests/base64/base64_functions_test.cpp |                        |
+| ./tests/containers/list_test.cpp         |                        |
+| ./tests/containers/map_test.cpp          |                        |
+| ./tests/containers/multimap_test.cpp     |                        |
+| ./tests/containers/multiset_test.cpp     |                        |
+| ./tests/containers/queue_test.cpp        |                        |
+| ./tests/containers/set_test.cpp          |                        |
+| ./tests/containers/stack_test.cpp        |                        |
+| ./tests/containers/vector_test.cpp       |                        |
+| ./tests/json/JsonTest.cpp                | Xiaoxing YE            |
+| ./tests/json/json_functions_test.cpp     | Xiaoxing YE            |
+| ./tests/math_utils/math_functions_test.cpp | Pengfei YU             |
+| ./tests/network/network_functions_test.cpp | Xiaoxing YE            |
+| ./tests/random/*                         | Pengfei YU             |
+| ./tests/string_utils/TrieTest.cpp        | Pengfei YU             |
+| ./tests/string_utils/string_functions_test.cpp | Xiaoxing YE            |
+| ./tests/test_main.cpp                    | Pengfei YU             |
  
 
 ## What we have learned?
