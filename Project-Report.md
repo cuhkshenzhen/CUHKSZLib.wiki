@@ -172,5 +172,6 @@ Xiaoxing Ye:
 
 Utils
 
--  Network (get and post method): It is hard to implement a network library from scratch, since we only use standard library and there is no such methods to use. If we adopt third-party libraries like cURL or boost, it violates our goal (to minimize the requirement).
--  ​
+- Network (get and post method): It is hard to implement a network library from scratch, since we only use standard library and there is no such methods to use. If we adopt third-party libraries like cURL or boost, it violates our goal (to minimize the requirement).
+
+Error function now is just a macro that outputs the error message and the function where the error happens. The stack information is not included.
