@@ -168,6 +168,14 @@ Xiaoxing Ye:
 -  How to write readable codes. We work in team and do code reviews by companions, so it is very necessary to write codes that others can read.
 -  How to adopt knowledges learned in course into actual practice. For example in JSON, template classes are widely used since it is a container. Many others like function pointers, iterators, overridden methods are also used.
 
+Pengfei Yu:
+
+* How to design and implement the inherent hierarchy. As the random distribution classes all have a base class: Distribution, which is a virtual abstract class and provide a next public method only. So that the user can assign any random distribution to a Distribution pointer and use the next method.
+* How to use the C++ RAII(Resource Acquisition Is Initialization) principle and smart pointers to avoid the use of raw pointers.
+* How to write unit tests and integration tests with google test framework.
+* How to implement the algorithms which are described in natural language and pseudocode.
+
+
 ## What we have not done (compared with the proposal)?
 
 Utils
