@@ -12,7 +12,7 @@ Project Maintainers:
 
 ## What we have done?
 
-Common:
+### Common:
 
 -  Adopted C++ 11 standard.
 -  Highly depends on CI (Continuous Integration) to test the library in multi-platforms (Linux, macOS and Windows) and under different compilers (G++, Clang and MSVC).
@@ -20,36 +20,55 @@ Common:
 -  Able to be pre-compiled and use later.
 -  Use CMake to auto-generate Makefile, more flexible.
 -  Code reviewed by teammates, reducing errors.
+-  Samples that make users easily understand how to use our library.
+-  No external library is used, and the prebuilt binary is less than 1MB
+-  Project files for famous IDEs (Qt creator, Visual Studio, etc.) are provided
 
-…
-
-Algorithms
+### Algorithms
 
 -  `mapAll` function for containers: You are able to loop the whole container and apply a function to each of them. Result will be returned.
 -  Container filter: Similar to `mapAll`, while all elements where the function returns true will be returned.
--  Zip: Cartesian product of containers. Works like 
+-  Zip: Cartesian product of containers. Works like ...
+-  Kmp Search:  [Knuth–Morris–Pratt algorithm](https://en.wikipedia.org/wiki/Knuth%E2%80%93Morris%E2%80%93Pratt_algorithm), a algorithm invented by Knuth, Morris and Pratt that enables fast string searching.
+-  Edit Distance: [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance), the least number of steps to change one string to another. Widely used in spelling check and other text based AI.
 
-Utils
+### Utils
 
 -  Base64 Encode & Decode: 
 
    >  **Base64** is a group of similar [binary-to-text encoding](https://en.wikipedia.org/wiki/Binary-to-text_encoding) schemes that represent [binary data](https://en.wikipedia.org/wiki/Binary_data) in an [ASCII](https://en.wikipedia.org/wiki/ASCII) string format by translating it into a [radix](https://en.wikipedia.org/wiki/Radix)-64 representation.  
    >
-   >  — WikiPedia (https://en.wikipedia.org/wiki/Base64) 
+   >  — Wikipedia (https://en.wikipedia.org/wiki/Base64) 
 
    In this library, you can encode or decode a string using Base64 scheme.
 
--  urlEncode: You can encode a string to be used in a query part of a URL, as a convenient way to pass variables to the web page.
+- urlEncode: You can encode a string to be used in a query part of a URL, as a convenient way to pass variables to the web page.
 
--  urlDecode: A reverse function of urlEncode. Decode a string into its originated form.
+- urlDecode: A reverse function of urlEncode. Decode a string into its originated form.
 
--  JSON (Simple form)
+- JSON (Simple form)
 
    -  **JSON** (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. 
    -  In this library, you can parse an JSON string into a C++ object. You may also build an JSON object from scratch.
    -  The API is very simple and it supports range-based iteration (new feature in C++ 11)
 
--  stringCast: You may cast a string to any type you want (need to have operator>> method).
+- stringCast: You may cast a string to any type you want (need to have operator>> method).
+
+### Random
+
+- Simple random functions like `randomInt`, `randomDouble`, can be easily used either by free functions or by class object
+- Generating random number according to certain random distribution, including: Bernoulli, binomial, chi-squared, exponential, gamma, geometric, negative binomial, normal, Poisson, Student-t, uniform (both discrete and continuous). These distributions can all be used by simply call their `next` method.
+
+### Math functions
+
+- Common used functions: gcd, lcm, factorial, permutation number, binomial number
+- Statistics functions: sum, mean, (sample and population) variance and standard deviation
+- Fast integer pow (binary power): Use divide and conquer to compute the power of an integer faster and more precisely (comparing to the `std::pow`)
+
+### Data structures
+
+- Trie: A set like data structure optimized for storing strings, (https://en.wikipedia.org/wiki/Trie). Implementing with the DAT (Double Array Trie) which is invented by J. Aoe, K. Morimoto and K. Sato in 1992. It has a simple interface so the user can use it as if it is a set. It also supports range based for loop.
+
 
 ## Project Structure and Responsibility
 
