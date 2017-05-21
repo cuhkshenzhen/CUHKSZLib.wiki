@@ -30,7 +30,7 @@ Project Maintainers:
 
 -  `mapAll` function for containers: You are able to loop the whole container and apply a function to each of them. Result will be returned.
 -  Container filter: Similar to `mapAll`, while all elements where the function returns true will be returned.
--  Zip: Cartesian product of containers. Works like ...
+-  Zip: [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product) of containers. Works like the same function in Python.
 -  Kmp Search:  [Knuth–Morris–Pratt algorithm](https://en.wikipedia.org/wiki/Knuth%E2%80%93Morris%E2%80%93Pratt_algorithm), a algorithm invented by Knuth, Morris and Pratt that enables fast string searching.
 -  Edit Distance: [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance), the least number of steps to change one string to another. Widely used in spelling check and other text based AI.
 
