@@ -71,9 +71,21 @@ Project Maintainers:
 
 - Trie: A set like data structure optimized for storing strings, (https://en.wikipedia.org/wiki/Trie). Implementing with the DAT (Double Array Trie) which is invented by J. Aoe, K. Morimoto and K. Sato in 1992. It has a simple interface so the user can use it as if it is a set. It also supports range based for loop.
 
-- BST(Splay Tree): Binary Search Tree, using splay to balance the height to make average height become log(2, n), support order maintain, interval add, interval mul, query inteval max, query interval min, query interval sum. Using template for ValueType, make it more flexible.
+- BST(Splay Tree): Binary Search Tree, using splay to balance the height to make average height become log(2, n), support dynamic maintain order, find k-th element, dynamic insert and erase. Using template for ValueType, make it more flexible.
 
-- SegmentTree: 
+- SegmentTree: Using binary divide and conquer algorithm and flag, support interval add, interval mul, query inteval max, query interval min, query interval sum. Using a std::vector to initialize, using template ValueType support flexible type.
+
+### Graph
+- Vertex: a graph vertex class, including id, val, inEdges and outEdges member. Use with Edge, can deal with almost all graph problem.
+
+- Edge: use with Vertex, including Vertex from, to, val, valid member, can deal with almost all graph problem, except network flow, may be add capacity into it in the future.
+
+### Geometry
+- Point: use template to decide the num of space, support n-space point. Also use as GVector, support all the operator of vector, including addition, subtraction, dot product, cross product, etc.
+
+- Line: use a point and a vector to define a line. Support 3 free function: getIntersection, disToLine, disToSegment 
+
+- Circle: use a point and radius to define a line. Support interface getArea, getPerimeter, getPoint(by rad).
 
 ### Containers
 - Redesign the interface of some container classes: For `Map`, remove `find` and `equal_range` method, replaced with `contains`. For `MultiMap`, using a modified `find` method to return a set of value with correspond key, `equal_range` method is also removed. For other containers, the methods are similar to stl containers.
