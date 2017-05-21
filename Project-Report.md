@@ -177,9 +177,9 @@ Project Maintainers:
 | ./tests/string_utils/TrieTest.cpp        | Pengfei YU             |
 | ./tests/string_utils/string_functions_test.cpp | Xiaoxing YE            |
 | ./tests/test_main.cpp                    | Pengfei YU             |
-| ./tests/geometry/PointTest.cpp           | Xuan Huang             |
-| ./tests/geometry/LineTest.cpp            | Xuan Huang             |
-| ./tests/geometry/CircleTest.cpp          | Xuan Huang             |
+| ./tests/geometry/PointTest.cpp           | Xuan HUANG             |
+| ./tests/geometry/LineTest.cpp            | Xuan HUANG             |
+| ./tests/geometry/CircleTest.cpp          | Xuan HUANG             |
   
  
 
