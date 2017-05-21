@@ -207,6 +207,14 @@ Xianggang Yu:
 - How to design template class interface in the client's position. Some interfaces of standard library containers are not user-friendly to clients, thus I need to refine them in my code.
 - How to write unit tests with google test framework.
 
+Xuan HUANG
+
+- How to really cooperate with other group members. Although I have programmed a lot, I always work alone with contest problem. Even in undergraduate research with prof.Yang, I do my work nearly alone. Through this project, I got many experiences about cooperation, first negotiate with others about coding style, directory structure, compatibility, etc. Of course, also much experience about git, especially how to deal with horrible conflict.
+
+- Because I have joined the training of IO(), when I went to class, I always think it is so simple that I no need to listen. However, in this project, I use many technology in class which may never appear in IO, like function objects, overload iterator, template, friend, etc. By using them, I get a better understanding. Various situation of reference, pointer, const notation, static notation also make me more skillful about them.
+
+- Of course, I have learned many things beyond class. Like how to write CMakeLists.txt to use cmake to generate Makefile to compile project file. I did several tutorials in http://cmake.org, and learned from Pengfei YU. Learning how to use delegate construction to make construction clearer and easier updated. Moreover, we use google test to do the unit test, I also learned how to use google test to test code easier than traditional using `assert`.
+
 ## What we have not done (compared with the proposal)?
 
 Utils
