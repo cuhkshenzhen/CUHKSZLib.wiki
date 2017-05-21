@@ -75,6 +75,9 @@ Project Maintainers:
 
 - SegmentTree: 
 
+###Containers
+- Redesign the interface of some container classes: For `Map`, remove `find` and `equal_range` method, replaced with `contains`. For `MultiMap`, using a modified `find` method to return a set of value with correspond key, `equal_range` method is also removed. For other containers, the methods are similar to stl containers.
+
 ## Project Structure and Responsibility
 
 #### Xuan HUANG (115010159)
