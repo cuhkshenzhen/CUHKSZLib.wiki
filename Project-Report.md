@@ -147,8 +147,7 @@ Project Maintainers:
 | ./src/include/graph/Edge.h               | Xuan HUANG             |
 | ./src/include/graph/Tree.h               | Xuan HUANG             |
 | ./src/include/graph/BST.h                | Xuan HUANG             |
-| ./src/include/graph/SegmentTree.h        | Xuan HUANG             |
-| ./src/include/graph/DFS.h                | Xuan HUANG             |
+| ./src/include/graph/SegmentTree.h        | Xuan HUANG             |]
 | ./src/include/graph.h                    | Xuan HUANG             |
 | ./src/include/json/Json.h                | Xiaoxing YE            |
 | ./src/include/json/json_functions.h      | Xiaoxing YE            |
@@ -197,8 +196,11 @@ Project Maintainers:
 | ./tests/geometry/PointTest.cpp           | Xuan HUANG             |
 | ./tests/geometry/LineTest.cpp            | Xuan HUANG             |
 | ./tests/geometry/CircleTest.cpp          | Xuan HUANG             |
-  
- 
+| ./tests/graph/BSTTest.cpp                | Xuan HUANG             |
+| ./tests/graph/SegmentTreeTest.cpp        | Xuan HUANG             |
+| ./tests/graph/TreeTest.cpp               | Xuan HUANG             |
+| ./tests/graph/VertexTest.cpp             | Xuan HUANG             |
+| ./tests/graph/EdgeTest.cpp               | Xuan HUANG             |
 
 ## What we have learned?
 
