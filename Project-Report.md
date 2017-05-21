@@ -150,6 +150,9 @@ Project Maintainers:
 | ./src/json/json_functions.cpp            | Xiaoxing YE            |
 | ./src/math_utils/binary_pow.cpp          | Pengfei YU             |
 | ./src/math_utils/statistics.cpp          | Pengfei YU             |
+| ./src/math_utils/MatrixTest.cpp          | Xuan Huang             |
+| ./src/math_utils/BigNumTest.cpp          | Xuan Huang             |
+| ./src/math_utils/FractionTest.cpp        | Xuan Huang             |
 | ./src/network/network_functions.cpp      | Xiaoxing YE            |
 | ./src/random/*                           | Pengfei YU             |
 | ./src/string_utils/Trie.cpp              | Pengfei YU             |
@@ -171,6 +174,10 @@ Project Maintainers:
 | ./tests/string_utils/TrieTest.cpp        | Pengfei YU             |
 | ./tests/string_utils/string_functions_test.cpp | Xiaoxing YE            |
 | ./tests/test_main.cpp                    | Pengfei YU             |
+| ./tests/geometry/PointTest.cpp           | Xuan Huang             |
+| ./tests/geometry/LineTest.cpp            | Xuan Huang             |
+| ./tests/geometry/CircleTest.cpp          | Xuan Huang             |
+  
  
 
 ## What we have learned?
