@@ -71,6 +71,9 @@ Project Maintainers:
 
 - Trie: A set like data structure optimized for storing strings, (https://en.wikipedia.org/wiki/Trie). Implementing with the DAT (Double Array Trie) which is invented by J. Aoe, K. Morimoto and K. Sato in 1992. It has a simple interface so the user can use it as if it is a set. It also supports range based for loop.
 
+- BST(Splay Tree): Binary Search Tree, using splay to balance the height to make average height become log(2, n), support order maintain, interval add, interval mul, query inteval max, query interval min, query interval sum. Using template for ValueType, make it more flexible.
+
+- SegmentTree: 
 
 ## Project Structure and Responsibility
 
