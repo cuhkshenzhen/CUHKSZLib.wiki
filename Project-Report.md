@@ -80,6 +80,8 @@ Project Maintainers:
 
 - Edge: use with Vertex, including Vertex from, to, val, valid member, can deal with almost all graph problem, except network flow, may be add capacity into it in the future.
 
+- Tree: including fa, sons, ancestor(using doubly). Support LCA and gitDistance with time complexity O(logn), implement.
+
 ### Geometry
 - Point: use template to decide the num of space, support n-space point. Also use as GVector, support all the operator of vector, including addition, subtraction, dot product, cross product, etc.
 
