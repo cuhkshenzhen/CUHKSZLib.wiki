@@ -1,5 +1,7 @@
 GitHub: https://github.com/cuhkshenzhen/CUHKSZLib
 
+Document can be found here: https://cuhkshenzhen.github.io/CUHKSZLib/
+
 Project Maintainers:
 
 余鹏飞 Pengfei YU (115010271)
